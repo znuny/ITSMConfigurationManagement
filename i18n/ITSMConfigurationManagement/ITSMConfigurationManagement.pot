@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ITSMConfigurationManagement\n"
-"POT-Creation-Date: 2026-08-05 12:22+0000\n"
+"POT-Creation-Date: 2026-12-08 14:38+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -52,6 +52,42 @@ msgstr ""
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Activate this option to remove links between the ticket and config items that are removed from this field."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer ID (agent interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the agent interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer user (agent interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer user, in the agent interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer ID (customer interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the customer interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer user (customer interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer user, in the customer interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter)."
 msgstr ""
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
@@ -564,10 +600,6 @@ msgstr ""
 
 #. XML Definition: ITSMConfigurationManagement.sopm
 msgid "Retired"
-msgstr ""
-
-#. XML Definition: ITSMConfigurationManagement.sopm
-msgid "Review"
 msgstr ""
 
 #. XML Definition: ITSMConfigurationManagement.sopm

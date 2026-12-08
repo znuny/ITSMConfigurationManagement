@@ -33,6 +33,20 @@ sub Data {
     $Self->{Translation}->{'Config item link removal'} = 'Konfigurációelem hivatkozáseltávolítása';
     $Self->{Translation}->{'Activate this option to remove links between the ticket and config items that are removed from this field.'} =
         'Aktiválja ezt a beállítást, hogy eltávolítsa azon jegy és konfigurációelemek közötti kapcsolatokat, amelyek eltávolításra kerültek ebből a mezőből.';
+    $Self->{Translation}->{'Restrict to customer ID (agent interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the agent interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer user (agent interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the agent interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer ID (customer interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the customer interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer user (customer interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the customer interface.'} =
+        '';
+    $Self->{Translation}->{'Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter).'} =
+        '';
     $Self->{Translation}->{'Config item key'} = 'Konfigurációelem kulcsa';
     $Self->{Translation}->{'These dynamic fields will be filled with values of the same selected config item(s).'} =
         'Ezek a dinamikus mezők ugyanazon kiválasztott konfigurációelemek értékeivel lesznek kitöltve.';
@@ -215,7 +229,6 @@ sub Data {
     $Self->{Translation}->{'Production'} = 'Produktív';
     $Self->{Translation}->{'Repair'} = 'Javítás';
     $Self->{Translation}->{'Retired'} = 'Visszavont';
-    $Self->{Translation}->{'Review'} = 'Vizsgálat';
     $Self->{Translation}->{'Test/QA'} = 'Tesztelés/QA';
     $Self->{Translation}->{'Laptop'} = 'Laptop';
     $Self->{Translation}->{'Desktop'} = 'Asztali';

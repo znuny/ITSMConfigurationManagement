@@ -4,8 +4,7 @@ msgstr ""
 "POT-Creation-Date: 2020-09-22 13:14+0000\n"
 "PO-Revision-Date: 2026-12-08 14:36+0000\n"
 "Last-Translator: Balázs Úr <balazs@urbalazs.hu>\n"
-"Language-Team: Hungarian <https://translations.znuny.org/projects/znuny/"
-"itsmconfigurationmanagement/hu/>\n"
+"Language-Team: Hungarian <https://translations.znuny.org/projects/znuny/itsmconfigurationmanagement/hu/>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1316,3 +1315,40 @@ msgstr "Üzembe állítási állapotok szerint szűri az ügyfél konfiguráció
 #. SysConfig
 msgid "Ticket event module that updates dynamic fields."
 msgstr "Jegyeseménymodul, amely frissíti a dinamikus mezőket."
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer ID (agent interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the agent interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer user (agent interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer user, in the agent interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer ID (customer interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the customer interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer user (customer interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer user, in the customer interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter)."
+msgstr ""
+

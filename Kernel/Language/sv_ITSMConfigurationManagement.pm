@@ -33,6 +33,20 @@ sub Data {
     $Self->{Translation}->{'Config item link removal'} = '';
     $Self->{Translation}->{'Activate this option to remove links between the ticket and config items that are removed from this field.'} =
         '';
+    $Self->{Translation}->{'Restrict to customer ID (agent interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the agent interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer user (agent interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the agent interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer ID (customer interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the customer interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer user (customer interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the customer interface.'} =
+        '';
+    $Self->{Translation}->{'Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter).'} =
+        '';
     $Self->{Translation}->{'Config item key'} = '';
     $Self->{Translation}->{'These dynamic fields will be filled with values of the same selected config item(s).'} =
         '';
@@ -215,7 +229,6 @@ sub Data {
     $Self->{Translation}->{'Production'} = '';
     $Self->{Translation}->{'Repair'} = 'Reperation';
     $Self->{Translation}->{'Retired'} = 'Pensionerad';
-    $Self->{Translation}->{'Review'} = 'Översyn';
     $Self->{Translation}->{'Test/QA'} = 'Test/QA';
     $Self->{Translation}->{'Laptop'} = 'Laptop';
     $Self->{Translation}->{'Desktop'} = 'Desktop';

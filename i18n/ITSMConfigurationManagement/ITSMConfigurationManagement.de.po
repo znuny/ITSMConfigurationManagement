@@ -1316,3 +1316,39 @@ msgstr "Filtert die Kunden-Config-Items nach Verwendungsstatus in das Kunden-Con
 msgid "Ticket event module that updates dynamic fields."
 msgstr "Ticket-Event-Modul, das dynamische Felder aktualisiert."
 
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer ID (agent interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the agent interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer user (agent interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer user, in the agent interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer ID (customer interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the customer interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restrict to customer user (customer interface)"
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Activate this option to only show config items assigned to the ticket's customer user, in the customer interface."
+msgstr ""
+
+#. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
+msgid "Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter)."
+msgstr ""
+

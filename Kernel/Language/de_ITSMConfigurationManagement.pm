@@ -33,6 +33,20 @@ sub Data {
     $Self->{Translation}->{'Config item link removal'} = 'Config-Item-Links entfernen';
     $Self->{Translation}->{'Activate this option to remove links between the ticket and config items that are removed from this field.'} =
         'Aktivieren Sie diese Option, um Verknüpfungen zwischen Ticket und Config-Items zu entfernen, die aus diesem Feld entfernt wurden.';
+    $Self->{Translation}->{'Restrict to customer ID (agent interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the agent interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer user (agent interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the agent interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer ID (customer interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the customer interface.'} =
+        '';
+    $Self->{Translation}->{'Restrict to customer user (customer interface)'} = '';
+    $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the customer interface.'} =
+        '';
+    $Self->{Translation}->{'Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter).'} =
+        '';
     $Self->{Translation}->{'Config item key'} = 'Config-Item-Schlüssel';
     $Self->{Translation}->{'These dynamic fields will be filled with values of the same selected config item(s).'} =
         'Diese dynamischen Felder werden mit den Werten aus dem/den gewählten Config-Item(s) befüllt.';
@@ -215,7 +229,6 @@ sub Data {
     $Self->{Translation}->{'Production'} = 'Produktiv';
     $Self->{Translation}->{'Repair'} = 'In Reparatur';
     $Self->{Translation}->{'Retired'} = 'Außer Dienst';
-    $Self->{Translation}->{'Review'} = 'Unter Review';
     $Self->{Translation}->{'Test/QA'} = 'Test/QS';
     $Self->{Translation}->{'Laptop'} = 'Laptop';
     $Self->{Translation}->{'Desktop'} = 'Desktop';
@@ -320,8 +333,7 @@ sub Data {
         'Definiert das Übersichtsmodul um die "Klein"-Ansicht einer Configuration Items-Liste anzuzeigen.';
     $Self->{Translation}->{'Defines regular expressions individually for each ConfigItem class to check the ConfigItem name and to show corresponding error messages.'} =
         'Definiert reguläre Ausdrücke individuell für jedes Configuration Item, um den Namen des Configuration Item zu überprüfen und entsprechende Fehlermeldungen anzuzeigen.';
-    $Self->{Translation}->{'Defines the default search attribute for CI search screen.'} =
-        'Definiert das Standard-Suchattribut für die Configuration Items-Suche.';
+    $Self->{Translation}->{'Defines the default search attribute for CI search screen.'} = 'Definiert das Standard-Suchattribut für die Configuration Items-Suche.';
     $Self->{Translation}->{'Defines the default subobject of the class \'ITSMConfigItem\'.'} =
         'Definiert das Standard-Unterobjekt der Klasse \'ITSMConfigItem\'.';
     $Self->{Translation}->{'Defines the number of rows for the CI definition editor in the admin interface.'} =
@@ -459,8 +471,7 @@ sub Data {
         'Diese Konfiguration registriert ein Frontend-Modul für die Agenten-Interface, das die AJAX-Schnittstelle für AgentITSMConfigItemCustomerCIsWidget bereitstellt.';
     $Self->{Translation}->{'Ticket event module that creates and removes links between tickets and config items.'} =
         'Ticket-Event-Modul, das Links zwischen Tickets und Config-Items erstellt und entfernt.';
-    $Self->{Translation}->{'Ticket event module that updates dynamic fields.'} =
-        'Ticket-Event-Modul, das dynamische Felder aktualisiert.';
+    $Self->{Translation}->{'Ticket event module that updates dynamic fields.'} = 'Ticket-Event-Modul, das dynamische Felder aktualisiert.';
     $Self->{Translation}->{'class'} = 'Klasse';
     $Self->{Translation}->{'global'} = 'Global';
     $Self->{Translation}->{'postproductive'} = 'Post-produktiv';
