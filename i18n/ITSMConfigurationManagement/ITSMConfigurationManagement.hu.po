@@ -4,8 +4,7 @@ msgstr ""
 "POT-Creation-Date: 2020-09-22 13:14+0000\n"
 "PO-Revision-Date: 2026-12-09 13:51+0000\n"
 "Last-Translator: Balázs Úr <balazs@urbalazs.hu>\n"
-"Language-Team: Hungarian <https://translations.znuny.org/projects/znuny/"
-"itsmconfigurationmanagement/hu/>\n"
+"Language-Team: Hungarian <https://translations.znuny.org/projects/znuny/itsmconfigurationmanagement/hu/>\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1323,9 +1322,7 @@ msgstr "Korlátozás ügyfél-azonosítóra (ügyintézői felület)"
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the agent interface."
-msgstr ""
-"Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-azonosítójához rendelt "
-"konfigurációelemeket jelenítse meg az ügyintézői felületen."
+msgstr "Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-azonosítójához rendelt konfigurációelemeket jelenítse meg az ügyintézői felületen."
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Restrict to customer user (agent interface)"
@@ -1333,9 +1330,7 @@ msgstr "Korlátozás ügyfél-felhasználóra (ügyintézői felület)"
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Activate this option to only show config items assigned to the ticket's customer user, in the agent interface."
-msgstr ""
-"Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-felhasználójához rendelt "
-"konfigurációelemeket jelenítse meg az ügyintézői felületen."
+msgstr "Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-felhasználójához rendelt konfigurációelemeket jelenítse meg az ügyintézői felületen."
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Restrict to customer ID (customer interface)"
@@ -1343,9 +1338,7 @@ msgstr "Korlátozás ügyfél-azonosítóra (ügyfélfelület)"
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Activate this option to only show config items assigned to the ticket's customer ID, in the customer interface."
-msgstr ""
-"Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-azonosítójához rendelt "
-"konfigurációelemeket jelenítse meg az ügyfélfelületen."
+msgstr "Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-azonosítójához rendelt konfigurációelemeket jelenítse meg az ügyfélfelületen."
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Restrict to customer user (customer interface)"
@@ -1353,15 +1346,9 @@ msgstr "Korlátozás ügyfél-felhasználóra (ügyfélfelület)"
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Activate this option to only show config items assigned to the ticket's customer user, in the customer interface."
-msgstr ""
-"Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-felhasználójához rendelt "
-"konfigurációelemeket jelenítse meg az ügyfélfelületen."
+msgstr "Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-felhasználójához rendelt konfigurációelemeket jelenítse meg az ügyfélfelületen."
 
 #. TT Template: Kernel/Output/HTML/Templates/Standard/AdminDynamicFieldConfigItem/Config.tt
 msgid "Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter)."
-msgstr ""
-"A korlátozás az ügyfél vagy az ügyfél-felhasználó információs-központ "
-"felületi elemeknél (ITSMConfigItem::Frontend::AgentCustomerInformationCenter "
-"vagy ITSMConfigItem::Frontend::AgentCustomerUserInformationCenter "
-"rendszerbeállítási csoportok) beállított konfigurációelemosztály-"
-"attribútumokon alapul."
+msgstr "A korlátozás az ügyfél vagy az ügyfél-felhasználó információs-központ felületi elemeknél (ITSMConfigItem::Frontend::AgentCustomerInformationCenter vagy ITSMConfigItem::Frontend::AgentCustomerUserInformationCenter rendszerbeállítási csoportok) beállított konfigurációelemosztály-attribútumokon alapul."
+

@@ -33,20 +33,20 @@ sub Data {
     $Self->{Translation}->{'Config item link removal'} = 'Konfigurációelem hivatkozáseltávolítása';
     $Self->{Translation}->{'Activate this option to remove links between the ticket and config items that are removed from this field.'} =
         'Aktiválja ezt a beállítást, hogy eltávolítsa azon jegy és konfigurációelemek közötti kapcsolatokat, amelyek eltávolításra kerültek ebből a mezőből.';
-    $Self->{Translation}->{'Restrict to customer ID (agent interface)'} = '';
+    $Self->{Translation}->{'Restrict to customer ID (agent interface)'} = 'Korlátozás ügyfél-azonosítóra (ügyintézői felület)';
     $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the agent interface.'} =
-        '';
-    $Self->{Translation}->{'Restrict to customer user (agent interface)'} = '';
+        'Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-azonosítójához rendelt konfigurációelemeket jelenítse meg az ügyintézői felületen.';
+    $Self->{Translation}->{'Restrict to customer user (agent interface)'} = 'Korlátozás ügyfél-felhasználóra (ügyintézői felület)';
     $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the agent interface.'} =
-        '';
-    $Self->{Translation}->{'Restrict to customer ID (customer interface)'} = '';
+        'Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-felhasználójához rendelt konfigurációelemeket jelenítse meg az ügyintézői felületen.';
+    $Self->{Translation}->{'Restrict to customer ID (customer interface)'} = 'Korlátozás ügyfél-azonosítóra (ügyfélfelület)';
     $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer ID, in the customer interface.'} =
-        '';
-    $Self->{Translation}->{'Restrict to customer user (customer interface)'} = '';
+        'Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-azonosítójához rendelt konfigurációelemeket jelenítse meg az ügyfélfelületen.';
+    $Self->{Translation}->{'Restrict to customer user (customer interface)'} = 'Korlátozás ügyfél-felhasználóra (ügyfélfelület)';
     $Self->{Translation}->{'Activate this option to only show config items assigned to the ticket\'s customer user, in the customer interface.'} =
-        '';
+        'Aktiválja ezt a beállítást, hogy csak a jegy ügyfél-felhasználójához rendelt konfigurációelemeket jelenítse meg az ügyfélfelületen.';
     $Self->{Translation}->{'Restriction is based on the config item class attribute(s) configured for the Customer/Customer User Information Center widgets (SysConfig groups ITSMConfigItem::Frontend::AgentCustomerInformationCenter / AgentCustomerUserInformationCenter).'} =
-        '';
+        'A korlátozás az ügyfél vagy az ügyfél-felhasználó információs-központ felületi elemeknél (ITSMConfigItem::Frontend::AgentCustomerInformationCenter vagy ITSMConfigItem::Frontend::AgentCustomerUserInformationCenter rendszerbeállítási csoportok) beállított konfigurációelemosztály-attribútumokon alapul.';
     $Self->{Translation}->{'Config item key'} = 'Konfigurációelem kulcsa';
     $Self->{Translation}->{'These dynamic fields will be filled with values of the same selected config item(s).'} =
         'Ezek a dinamikus mezők ugyanazon kiválasztott konfigurációelemek értékeivel lesznek kitöltve.';
